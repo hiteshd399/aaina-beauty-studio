@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rose-gold: #B76E79;
+  --color-rose-gold-light: #d4919a;
+  --color-rose-gold-dark: #9a5a63;
+  --color-soft-pink: #F8D7DA;
+  --color-champagne-gold: #D4AF37;
+  --color-cream: #FFF8F2;
+  --color-dark-text: #222222;
+  --color-light-text: #666666;
+  --color-bg-white: #FFFFFF;
+  --font-playfair: "Playfair Display", serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-poppins);
+  color: var(--color-dark-text);
+  background-color: var(--color-bg-white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-rose-gold);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-rose-gold-dark);
+}
+
+/* Selection styling */
+::selection {
+  background: var(--color-rose-gold);
+  color: white;
+}
+
+/* Utility classes */
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-rose-gold), var(--color-champagne-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(135deg, var(--color-rose-gold), var(--color-champagne-gold));
+}
+
+.bg-gradient-soft {
+  background: linear-gradient(135deg, var(--color-soft-pink), var(--color-cream));
+}
+
+.glow-rose-gold {
+  box-shadow: 0 0 20px rgba(183, 110, 121, 0.4), 0 0 60px rgba(183, 110, 121, 0.1);
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 30px rgba(183, 110, 121, 0.5), 0 0 80px rgba(183, 110, 121, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Glass morphism */
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-dark {
+  background: rgba(34, 34, 34, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
