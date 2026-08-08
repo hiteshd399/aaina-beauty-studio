@@ -87,8 +87,8 @@ export default function Footer() {
   return (
     <footer className="bg-dark-text text-white">
       {/* Main Footer */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16">
           {/* Brand */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -171,8 +171,8 @@ export default function Footer() {
             transition={{ duration: 0.6, delay: 0.3 }}
           >
             <h4 className="font-playfair text-lg font-semibold mb-6 text-rose-gold">Contact Us</h4>
-            <div className="space-y-3 text-sm">
-              <p className="text-white/60">
+            <div className="space-y-4 text-sm">
+              <p className="text-white/70 leading-relaxed">
                 New Baneshwor, beside Sassylassy,<br />
                 Kathmandu, Nepal 44600
               </p>
@@ -205,7 +205,7 @@ export default function Footer() {
 
       {/* Bottom Bar */}
       <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-white/40 text-sm text-center sm:text-left">
             © 2026 Aaina Beauty Studio & Academy. All Rights Reserved.
           </p>

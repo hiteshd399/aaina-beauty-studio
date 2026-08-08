@@ -104,7 +104,7 @@ function ContactInfoCard({ icon: Icon, label, value, href }) {
 
   return (
     <motion.div
-      className="bg-white rounded-xl p-5 flex items-center gap-4 shadow-sm hover:shadow-md transition-shadow duration-300"
+      className="bg-white rounded-3xl p-6 flex items-center gap-5 shadow-sm hover:shadow-md transition-shadow duration-300"
       variants={fadeUp}
     >
       {href ? (
@@ -128,11 +128,11 @@ function ContactInfoCard({ icon: Icon, label, value, href }) {
    ══════════════════════════════════════════════════════════════════ */
 export default function Contact() {
   return (
-    <section id="contact" className="bg-[#FFF8F2] py-20 lg:py-28">
+    <section id="contact" className="bg-[#FFF8F2] py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <motion.div
-          className="text-center mb-14"
+          className="text-center mb-16"
           variants={fadeUp}
           initial="hidden"
           whileInView="visible"
@@ -149,7 +149,7 @@ export default function Contact() {
         </motion.div>
 
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
 
           <motion.div
             className="space-y-6"
@@ -159,43 +159,13 @@ export default function Contact() {
             viewport={{ once: true }}
           >
 
-            <div className="space-y-3">
+            <div className="space-y-6">
               {contactInfo.map((item) => (
                 <ContactInfoCard key={item.label} {...item} />
               ))}
             </div>
 
 
-            <motion.div
-              className="flex flex-wrap gap-3 pt-4"
-              variants={fadeUp}
-            >
-              <a
-                href="tel:+9779861575600"
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-[#B76E79] to-[#d4919a] text-white font-poppins text-sm font-medium px-7 py-3.5 rounded-xl hover:shadow-lg hover:shadow-[#B76E79]/25 transition-all duration-300"
-              >
-                <Phone size={16} />
-                Call Now
-              </a>
-
-              <a
-                href="https://wa.me/9779861575600"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-green-500 text-white font-poppins text-sm font-medium px-7 py-3.5 rounded-xl hover:bg-green-600 hover:shadow-lg hover:shadow-green-500/25 transition-all duration-300"
-              >
-                <MessageCircle size={16} />
-                WhatsApp
-              </a>
-
-              <a
-                href="mailto:nita.kn11@gmail.com"
-                className="inline-flex items-center gap-2 border-2 border-[#B76E79] text-[#B76E79] font-poppins text-sm font-medium px-7 py-3.5 rounded-xl hover:bg-[#B76E79] hover:text-white transition-all duration-300"
-              >
-                <Mail size={16} />
-                Email
-              </a>
-            </motion.div>
           </motion.div>
 
 
@@ -206,17 +176,17 @@ export default function Contact() {
             whileInView="visible"
             viewport={{ once: true }}
           >
-            <div className="rounded-2xl overflow-hidden shadow-lg border border-[#F8D7DA]/40">
+            <div className="rounded-3xl overflow-hidden shadow-2xl border border-[#F8D7DA]/30">
               <iframe
                 title="Aaina Beauty Studio Location"
-                src="https://www.bing.com/maps/embed?h=400&w=800&cp=27.7172~85.3240&lvl=16&typ=d&sty=r&src=SHELL&form=BMEMJS"
+                src="https://www.bing.com/maps/embed?h=420&w=800&cp=27.7172~85.3240&lvl=16&typ=d&sty=r&src=SHELL&form=BMEMJS"
                 width="100%"
-                height="400"
+                height="420"
                 style={{ border: 0 }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="w-full"
+                className="w-full min-h-[420px]"
               />
             </div>
 
